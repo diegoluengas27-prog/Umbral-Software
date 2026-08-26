@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Umbral Software — Cruza el umbral hacia lo digital</title>
+<meta name="description" content="Umbral Software: desarrollo de software y soluciones digitales a la medida, desde Bogotá para toda Latinoamérica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-row">
+    <a href="#inicio" class="logo">
+      <span class="logo-mark" aria-hidden="true"></span>
+      Umbral<span class="logo-thin">Software</span>
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto" class="nav-cta">Hablemos</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- HERO: el umbral entre la noche (código) y el amanecer (producto) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Desarrollo de software · Bogotá, Colombia</p>
+        <h1>Cada proyecto tiene un <em>umbral</em>: el momento en que una idea se vuelve software real.</h1>
+        <p class="hero-lead">En Umbral Software acompañamos a empresas que están listas para cruzar esa línea: de la hoja de cálculo al sistema propio, del proceso manual al producto digital.</p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn btn-primary">Iniciar un proyecto</a>
+          <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="horizon-panel">
+          <div class="stars"></div>
+          <div class="sun"></div>
+          <div class="horizon-line"></div>
+          <div class="terrain"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="section nosotros">
+    <div class="container two-col">
+      <div>
+        <p class="eyebrow">Quiénes somos</p>
+        <h2>Un equipo pequeño, decisiones directas</h2>
+        <p>Umbral Software nació en Bogotá con una idea simple: los equipos de desarrollo no necesitan ser enormes para construir productos serios, necesitan ser claros. Diseñamos, programamos y publicamos software a la medida para pequeñas y medianas empresas que quieren dejar de improvisar con herramientas genéricas.</p>
+        <p>Trabajamos como una extensión del equipo de nuestros clientes: entendemos el problema antes de escribir la primera línea de código, y seguimos presentes después de la primera entrega.</p>
+      </div>
+      <dl class="stat-list">
+        <div class="stat">
+          <dt>2021</dt>
+          <dd>Año de fundación</dd>
+        </div>
+        <div class="stat">
+          <dt>Bogotá</dt>
+          <dd>Sede principal, cobertura remota en toda la región</dd>
+        </div>
+        <div class="stat">
+          <dt>3</dt>
+          <dd>Fases de todo proyecto: definir, construir, sostener</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="section servicios">
+    <div class="container">
+      <p class="eyebrow">Lo que hacemos</p>
+      <h2>Servicios</h2>
+      <div class="cards">
+
+        <article class="card">
+          <div class="card-mark">01</div>
+          <h3>Sitios y portales web</h3>
+          <p>Sitios corporativos, landing pages y portales institucionales construidos con HTML, CSS y JavaScript, optimizados para verse bien en cualquier dispositivo.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-mark">02</div>
+          <h3>Aplicaciones a la medida</h3>
+          <p>Sistemas internos y aplicaciones web diseñadas alrededor del proceso real de tu empresa, no al revés.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-mark">03</div>
+          <h3>Automatización con IA</h3>
+          <p>Integramos inteligencia artificial en flujos existentes: atención al cliente, generación de reportes y apoyo a la toma de decisiones.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-mark">04</div>
+          <h3>Mantenimiento y soporte</h3>
+          <p>Un proyecto no termina cuando se publica. Damos seguimiento, corregimos y evolucionamos el producto según cambian las necesidades del negocio.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section contacto">
+    <div class="container contacto-grid">
+      <div>
+        <p class="eyebrow">Hablemos</p>
+        <h2>¿Listo para cruzar el umbral?</h2>
+        <p>Cuéntanos qué necesitas construir. Respondemos en menos de 48 horas hábiles.</p>
+        <ul class="contact-info">
+          <li>Bogotá, Colombia</li>
+          <li>hola@umbralsoftware.co</li>
+          <li>+57 300 000 0000</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Cuéntanos sobre tu proyecto</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+        <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <p>&copy; <span id="year"></span> Umbral Software. Todos los derechos reservados.</p>
+    <p class="footer-slogan">Transformamos ideas en software real.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
